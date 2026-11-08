@@ -17,7 +17,7 @@
 | **推荐线路 C** | [👉 立即进入](https://m.xingqu16.top) | `m.xingqu16.top` | <font color="#2ea44f">● 正常运行</font> |
 | **推荐线路 D** | [👉 立即进入](https://m.xxxdd10.top) | `m.xxxdd10.top` | <font color="#2ea44f">● 正常运行</font> |
 | **推荐线路 D** | [👉 立即进入](https://m.xingqu15.top) | `m.xingqu15.top` | <font color="#2ea44f">● 正常运行</font> |
-| **推荐线路 D** | [👉 立即进入](https://m.eedff3.top) | `m.eedff3.top` | <font color="#2ea44f">● 正常运行</font> |
+| **推荐线路 D** | [👉 立即进入](https://m.xingqu17.top) | `m.xingqu17.top` | <font color="#2ea44f">● 正常运行</font> |
 | **推荐线路 E** | [👉 立即进入](https://m.xxxdd2.top) | `m.xxxdd2.top` | <font color="#2ea44f">● 正常运行</font> |
 
 ---
